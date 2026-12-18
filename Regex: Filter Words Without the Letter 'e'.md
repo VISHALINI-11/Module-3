@@ -31,3 +31,4 @@ print("Words without 'e':",l1)
 Words without 'e': ['goal', 'sit']
 ```
 ## Result
+Thus, the program to filter words without the letter 'e' using regex was executed successfully.
